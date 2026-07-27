@@ -79,14 +79,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "NavAIgator — Indoor Navigation, Reimagined" },
+      { title: "NavAIgator | Indoor Navigation, Reimagined" },
       {
         name: "description",
         content:
           "NavAIgator is an early-stage AI startup building browser-based indoor wayfinding for hospitals, universities, airports and campuses.",
       },
       { name: "author", content: "NavAIgator" },
-      { property: "og:title", content: "NavAIgator — Indoor Navigation, Reimagined" },
+      { property: "og:title", content: "NavAIgator | Indoor Navigation, Reimagined" },
       {
         property: "og:description",
         content: "Browser-based, AI-powered indoor wayfinding for complex buildings.",
