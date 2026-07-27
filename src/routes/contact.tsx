@@ -157,7 +157,7 @@ function ContactPage() {
                       <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary/8 text-primary">
                         <Mail className="h-4 w-4" />
                       </span>
-                      navaigator.team@gmail.com
+                      Mail
                     </a>
                   </li>
                   <li>

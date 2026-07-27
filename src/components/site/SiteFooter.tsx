@@ -43,7 +43,7 @@ export function SiteFooter() {
                 href="https://www.linkedin.com/company/navaigator-in/"
                 target="_blank"
                 rel="noreferrer noopener"
-                aria-label="NavAIgator on LinkedIn"
+                aria-label="LinkedIn"
                 className="grid h-9 w-9 place-items-center rounded-lg border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"
               >
                 <Linkedin className="h-4 w-4" />
