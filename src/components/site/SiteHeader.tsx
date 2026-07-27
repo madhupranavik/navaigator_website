@@ -24,15 +24,23 @@ export function SiteHeader() {
     >
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3.5 lg:px-8">
         <div className="flex min-w-0 items-center gap-10">
-          <Logo />
+          <Logo tone={scrolled ? "dark" : "light"} />
           <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
             {navLinks.map((link) => (
               <Link
                 key={link.to}
                 to={link.to}
                 activeOptions={{ exact: link.to === "/" }}
-                activeProps={{ className: "text-foreground bg-muted" }}
-                className="rounded-full px-3.5 py-2 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                activeProps={{
+                  className: scrolled
+                    ? "text-foreground bg-muted"
+                    : "text-secondary-foreground bg-white/10",
+                }}
+                className={`rounded-full px-3.5 py-2 text-sm font-medium transition-colors ${
+                  scrolled
+                    ? "text-muted-foreground hover:text-foreground"
+                    : "text-secondary-foreground/70 hover:text-secondary-foreground"
+                }`}
               >
                 {link.label}
               </Link>
@@ -51,7 +59,11 @@ export function SiteHeader() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="grid h-10 w-10 place-items-center rounded-xl border border-border bg-card text-foreground lg:hidden"
+            className={`grid h-10 w-10 place-items-center rounded-xl border lg:hidden ${
+              scrolled
+                ? "border-border bg-card text-foreground"
+                : "border-white/20 bg-white/10 text-secondary-foreground"
+            }`}
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
