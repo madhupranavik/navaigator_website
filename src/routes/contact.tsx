@@ -170,7 +170,7 @@ function ContactPage() {
                       <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary/8 text-primary">
                         <Linkedin className="h-4 w-4" />
                       </span>
-                      NavAIgator on LinkedIn
+                      LinkedIn
                     </a>
                   </li>
                 </ul>
