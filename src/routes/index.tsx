@@ -12,7 +12,7 @@ import { Observations } from "@/components/sections/Observations";
 import { PilotPartners } from "@/components/sections/PilotPartners";
 import { Faq } from "@/components/sections/Faq";
 
-const title = "NavAIgator — Indoor Navigation, Reimagined";
+const title = "NavAIgator | Indoor Navigation, Reimagined";
 const description =
   "AI-powered, browser-based indoor wayfinding for hospitals, universities, airports and campuses. An early-stage startup now accepting pilot collaborations.";
 
