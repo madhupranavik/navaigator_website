@@ -101,7 +101,7 @@ function ContactPage() {
                     "",
                     String(data.get("message") ?? ""),
                   ].join("\n");
-                  window.location.href = `mailto:hello@navaigator.io?subject=${encodeURIComponent(
+                  window.location.href = `mailto:navaigator.team@gmail.com?subject=${encodeURIComponent(
                     topic,
                   )}&body=${encodeURIComponent(body)}`;
                 }}
@@ -151,18 +151,18 @@ function ContactPage() {
                 <ul className="mt-6 space-y-4">
                   <li>
                     <a
-                      href="mailto:hello@navaigator.io"
+                      href="mailto:navaigator.team@gmail.com"
                       className="flex items-center gap-3 text-sm text-foreground transition-colors hover:text-primary"
                     >
                       <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-primary/8 text-primary">
                         <Mail className="h-4 w-4" />
                       </span>
-                      hello@navaigator.io
+                      navaigator.team@gmail.com
                     </a>
                   </li>
                   <li>
                     <a
-                      href="https://www.linkedin.com"
+                      href="https://www.linkedin.com/company/navaigator-in/"
                       target="_blank"
                       rel="noreferrer noopener"
                       className="flex items-center gap-3 text-sm text-foreground transition-colors hover:text-primary"

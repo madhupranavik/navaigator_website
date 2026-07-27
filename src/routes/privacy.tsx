@@ -36,7 +36,7 @@ const sections = [
   },
   {
     h: "Your choices",
-    p: "You can ask us to correct or delete the information you have shared by emailing hello@navaigator.io.",
+    p: "You can ask us to correct or delete the information you have shared by emailing navaigator.ai@gmail.com.",
   },
 ];
 

@@ -35,7 +35,7 @@ const sections = [
   },
   {
     h: "Contact",
-    p: "Questions about these terms can be sent to hello@navaigator.io.",
+    p: "Questions about these terms can be sent to navaigator.team@gmail.com.",
   },
 ];
 

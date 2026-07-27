@@ -40,7 +40,7 @@ export function SiteFooter() {
             </p>
             <div className="mt-5 flex items-center gap-3">
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/company/navaigator-in/"
                 target="_blank"
                 rel="noreferrer noopener"
                 aria-label="NavAIgator on LinkedIn"
@@ -49,7 +49,7 @@ export function SiteFooter() {
                 <Linkedin className="h-4 w-4" />
               </a>
               <a
-                href="mailto:hello@navaigator.io"
+                href="mailto:navaigator.team@gmail.com"
                 aria-label="Email NavAIgator"
                 className="grid h-9 w-9 place-items-center rounded-lg border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"
               >
