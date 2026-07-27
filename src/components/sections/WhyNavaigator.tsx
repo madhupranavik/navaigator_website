@@ -1,4 +1,4 @@
-import { Blocks, Gauge, HeartHandshake, Rocket, ScanEye, Universal } from "lucide-react";
+import { Blocks, Gauge, HeartHandshake, Rocket, ScanEye, Accessibility } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { Reveal } from "@/components/site/Reveal";
 
@@ -7,7 +7,7 @@ const reasons = [
   { icon: ScanEye, title: "No dedicated app", body: "Visitors use the browser they already have, from the first scan." },
   { icon: HeartHandshake, title: "Intuitive experience", body: "Guidance is written and drawn for someone walking, not studying a map." },
   { icon: Rocket, title: "Built to scale", body: "Structured for more floors, more buildings and more destinations over time." },
-  { icon: Universal, title: "Accessible by design", body: "Clear contrast, readable type and considered routing for different needs." },
+  { icon: Accessibility, title: "Accessible by design", body: "Clear contrast, readable type and considered routing for different needs." },
   { icon: Blocks, title: "Smart building ready", body: "Designed to sit alongside the other digital layers of a modern building." },
 ];
 
